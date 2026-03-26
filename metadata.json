@@ -1,0 +1,7 @@
+{
+  "name": "EduVoice AI",
+  "description": "An AI-powered voice tutor for education, interviews, and language learning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
